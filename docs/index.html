@@ -4,11 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Multi-Model AI Image Reference &amp; 4K Aspect Matrix — Img2Gen Companion</title>
+  <link rel="canonical" href="https://liuyan-wjy.github.io/img2gen-reference-prompts/">
   <meta name="description" content="Open MIT reference dimensions and multi-reference slot patterns for Nano Banana 3, GPT Image 2.6, and Seedream 5.5.">
   <style>
     body{font-family:system-ui,-apple-system,sans-serif;max-width:780px;margin:40px auto;padding:0 20px;line-height:1.65;color:#1e293b}
     h1,h2{color:#0f172a}
-    table{width:100%;border-collapse:collapse;margin:20px 0}
+    .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .note{font-size:14px;color:#475569}
+    table{min-width:560px;width:100%;border-collapse:collapse;margin:20px 0}
     th,td{border:1px solid #cbd5e1;padding:10px;text-align:left}
     th{background:#f8fafc}
     a{color:#0284c7}
@@ -18,14 +21,19 @@
   <h1>Multi-Model AI Image Reference &amp; 4K Aspect Matrix</h1>
   <p>Open MIT reference guide for pairing prompts with up to 5 reference images across Google Nano Banana 3, OpenAI GPT Image 2.6 (Economy, Flare, Sunburst), and ByteDance Seedream 5.5 on <a href="https://img2gen.com/">Img2Gen</a> (<a href="https://img2gen.com/ja-JP/ai-image-generator">日本語スタジオ</a>).</p>
   <h2>1K / 2K / 4K Dimension Reference</h2>
+  <div class="table-wrap">
   <table>
     <thead><tr><th>Aspect Ratio</th><th>1K Draft</th><th>2K Standard</th><th>4K Master</th><th>Recommended Workflow</th></tr></thead>
     <tbody>
       <tr><td>1:1</td><td>1024 × 1024</td><td>2048 × 2048</td><td>4096 × 4096</td><td>Ecommerce &amp; <a href="https://img2gen.com/ai-headshot-generator">AI Headshot Generator</a></td></tr>
       <tr><td>16:9</td><td>1024 × 576</td><td>2048 × 1152</td><td>4096 × 2304</td><td><a href="https://img2gen.com/youtube-thumbnail-generator">YouTube Thumbnail Generator</a></td></tr>
-      <tr><td>4:5</td><td>819 × 1024</td><td>1638 × 2048</td><td>3277 × 4096</td><td><a href="https://img2gen.com/ai-ad-creative-generator">AI Ad Creative Generator</a></td></tr>
+      <tr><td>9:16</td><td>576 × 1024</td><td>1152 × 2048</td><td>2304 × 4096</td><td>Vertical stories &amp; reels</td></tr>
+      <tr><td>4:3</td><td>1024 × 768</td><td>2048 × 1536</td><td>4096 × 3072</td><td>Feed ads (crop to 4:5 in an editor) — <a href="https://img2gen.com/ai-ad-creative-generator">AI Ad Creative Generator</a></td></tr>
+      <tr><td>3:4</td><td>768 × 1024</td><td>1536 × 2048</td><td>3072 × 4096</td><td>Portrait posters &amp; pins</td></tr>
     </tbody>
   </table>
+  </div>
+  <p class="note">Pixel sizes are nominal (long edge 1024 / 2048 / 4096); exact output dimensions can differ slightly by model. Img2Gen's studio offers 1:1, 4:3, 16:9, 3:4, 9:16 and Auto — there is no native 4:5 preset.</p>
   <h2>Drift-Resistant Multi-Reference Notes</h2>
   <ul>
     <li>Use <a href="https://img2gen.com/seedream-5-5">Seedream 5.5</a> when strict subject and product geometry preservation is required across scene swaps.</li>

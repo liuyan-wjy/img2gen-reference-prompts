@@ -11,7 +11,10 @@ Companion resource for [Img2Gen](https://img2gen.com/) ([日本語スタジオ](
 | `1:1` | `1024 x 1024` | `2048 x 2048` | `4096 x 4096` | Product listings, avatars, square creatives |
 | `16:9` | `1024 x 576` | `2048 x 1152` | `4096 x 2304` | [YouTube Thumbnails](https://img2gen.com/youtube-thumbnail-generator), widescreen headers |
 | `9:16` | `576 x 1024` | `1152 x 2048` | `2304 x 4096` | Vertical mobile stories & ad placements |
-| `4:5` | `819 x 1024` | `1638 x 2048` | `3277 x 4096` | Social feed ads ([AI Ad Creative Generator](https://img2gen.com/ai-ad-creative-generator)) |
+| `4:3` | `1024 x 768` | `2048 x 1536` | `4096 x 3072` | Feed ads, blog and slide visuals |
+| `3:4` | `768 x 1024` | `1536 x 2048` | `3072 x 4096` | Portrait posters, Pinterest-style pins |
+
+Pixel sizes are nominal (long edge 1024 / 2048 / 4096); exact output dimensions can differ slightly by model. Img2Gen's studio offers 1:1, 4:3, 16:9, 3:4, 9:16 and Auto. For a 4:5 social feed ad, generate 1:1 or 4:3 and crop to 4:5 in an editor (as the [AI Ad Creative Generator](https://img2gen.com/ai-ad-creative-generator) guide suggests).
 
 ## Multi-Reference Prompting Workflows
 
